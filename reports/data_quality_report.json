@@ -1,0 +1,114 @@
+{
+  "available": true,
+  "overall_validation_status": "PASS",
+  "validation_timestamp": "2026-12-18T17:04:59+00:00",
+  "fund_master_file": "1788499983024-b042c300-01_fund_master.csv",
+  "nav_history_file": "1788499983331-4389156d-02_nav_history.csv",
+  "detected_columns": {
+    "fund_master_scheme_col": "amfi_code",
+    "nav_history_scheme_col": "amfi_code",
+    "nav_value_col": "nav",
+    "nav_date_col": "date"
+  },
+  "metrics": {
+    "total_records_checked": 46040,
+    "fund_master_rows": 40,
+    "nav_history_rows": 46000,
+    "total_unique_fund_master_schemes": 40,
+    "total_unique_nav_history_schemes": 40,
+    "valid_matched_scheme_codes": 40,
+    "missing_from_nav_history_count": 0,
+    "extra_in_nav_history_count": 0,
+    "duplicate_fund_master_schemes_count": 0,
+    "missing_scheme_codes_count": 0,
+    "missing_nav_values_count": 0,
+    "invalid_nav_values_count": 0,
+    "invalid_nav_dates_count": 0,
+    "duplicate_nav_records_count": 0
+  },
+  "checks": [
+    {
+      "check_id": "total_unique_fund_master_schemes",
+      "label": "Total Unique Scheme Codes in Fund Master",
+      "count": 40,
+      "status": "INFO",
+      "detail": "Detected column 'amfi_code' in 1788499983024-b042c300-01_fund_master.csv."
+    },
+    {
+      "check_id": "total_unique_nav_history_schemes",
+      "label": "Total Unique Scheme Codes in NAV History",
+      "count": 40,
+      "status": "INFO",
+      "detail": "Detected column 'amfi_code' in 1788499983331-4389156d-02_nav_history.csv."
+    },
+    {
+      "check_id": "matched_scheme_codes",
+      "label": "Valid Matched Scheme Codes (Master & NAV History)",
+      "count": 40,
+      "status": "PASS",
+      "detail": "Scheme codes present in both 01_fund_master.csv and 02_nav_history.csv."
+    },
+    {
+      "check_id": "missing_from_nav_history",
+      "label": "Fund Master Schemes Missing from NAV History",
+      "count": 0,
+      "status": "PASS",
+      "detail": "All fund master scheme codes have NAV history coverage.",
+      "sample_codes": []
+    },
+    {
+      "check_id": "extra_in_nav_history",
+      "label": "Extra Scheme Codes in NAV History Not in Fund Master",
+      "count": 0,
+      "status": "PASS",
+      "detail": "No orphan scheme codes found in NAV history.",
+      "sample_codes": []
+    },
+    {
+      "check_id": "duplicate_fund_master_schemes",
+      "label": "Duplicate Scheme Codes in Fund Master",
+      "count": 0,
+      "status": "PASS",
+      "detail": "All scheme codes in fund master are unique.",
+      "sample_codes": []
+    },
+    {
+      "check_id": "missing_scheme_codes",
+      "label": "Missing / Null Scheme Codes",
+      "count": 0,
+      "status": "PASS",
+      "detail": "Fund Master missing: 0, NAV History missing: 0."
+    },
+    {
+      "check_id": "missing_nav_values",
+      "label": "Missing NAV Values",
+      "count": 0,
+      "status": "PASS",
+      "detail": "Checked column 'nav' in 1788499983331-4389156d-02_nav_history.csv."
+    },
+    {
+      "check_id": "invalid_nav_values",
+      "label": "Invalid or Non-Numeric / Non-Positive NAV Values",
+      "count": 0,
+      "status": "PASS",
+      "detail": "Non-numeric or <= 0 NAV records in column 'nav'."
+    },
+    {
+      "check_id": "invalid_nav_dates",
+      "label": "Invalid or Missing NAV Dates",
+      "count": 0,
+      "status": "PASS",
+      "detail": "Checked column 'date' in 1788499983331-4389156d-02_nav_history.csv."
+    },
+    {
+      "check_id": "duplicate_nav_records",
+      "label": "Duplicate NAV Records",
+      "count": 0,
+      "status": "PASS",
+      "detail": "Checked composite key (amfi_code, date)."
+    }
+  ],
+  "missing_from_nav_history": [],
+  "extra_in_nav_history": [],
+  "duplicate_fund_master_codes": []
+}

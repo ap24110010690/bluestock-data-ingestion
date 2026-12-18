@@ -1,0 +1,11 @@
+actual_filename,canonical_filename,columns,display_name,duplicate_rows,error,index,ingestion_timestamp,memory_usage_mb,rows,status,total_missing_values
+1788499983024-b042c300-01_fund_master.csv,01_fund_master.csv,15,Fund Master,0,,01,2026-12-18T17:11:53+00:00,0.0283,40,SUCCESS,0
+1788499983331-4389156d-02_nav_history.csv,02_nav_history.csv,3,NAV History,0,,02,2026-12-18T17:11:53+00:00,3.6412,46000,SUCCESS,0
+1788499984134-b0cbf625-03_aum_by_fund_house.csv,03_aum_by_fund_house.csv,5,AUM by Fund House,0,,03,2026-12-18T17:11:55+00:00,0.0142,90,SUCCESS,0
+1788499984405-d702a6c6-04_monthly_sip_inflows.csv,04_monthly_sip_inflows.csv,6,Monthly SIP Inflows,0,,04,2026-12-18T17:11:55+00:00,0.0048,48,SUCCESS,12
+1788499984721-4b860901-05_category_inflows.csv,05_category_inflows.csv,3,Category Inflows,0,,05,2026-12-18T17:11:55+00:00,0.0191,144,SUCCESS,0
+1788499985036-da4a0c4a-06_industry_folio_count.csv,06_industry_folio_count.csv,6,Industry Folio Count,0,,06,2026-12-18T17:11:55+00:00,0.0022,21,SUCCESS,0
+1788499985420-bb134abf-07_scheme_performance.csv,07_scheme_performance.csv,19,Scheme Performance,0,,07,2026-12-18T17:11:55+00:00,0.0183,40,SUCCESS,0
+1788499980509-304c1255-08_investor_transactions.csv,08_investor_transactions.csv,13,Investor Transactions,0,,08,2026-12-18T17:11:55+00:00,20.6887,32778,SUCCESS,0
+1788499982117-e3d6ab98-09_portfolio_holdings.csv,09_portfolio_holdings.csv,8,Portfolio Holdings,0,,09,2026-12-18T17:11:56+00:00,0.0929,322,SUCCESS,0
+1788499982615-f9647ab2-10_benchmark_indices.csv,10_benchmark_indices.csv,3,Benchmark Indices,0,,10,2026-12-18T17:11:57+00:00,1.0946,8050,SUCCESS,0

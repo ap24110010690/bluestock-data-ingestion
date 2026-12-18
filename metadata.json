@@ -1,0 +1,6 @@
+{
+  "name": "Bluestock MF Analytics",
+  "description": "Mutual Fund Data Ingestion & Quality Platform — CSV dataset ingestion, live AMFI NAV tracking via mfapi.in, fund master exploration, and AMFI scheme code validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

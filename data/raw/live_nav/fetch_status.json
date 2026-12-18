@@ -1,0 +1,47 @@
+{
+  "schemes": {
+    "119018": {
+      "last_fetch_timestamp": "2026-12-18T17:11:49+00:00",
+      "last_attempt_timestamp": "2026-12-18T17:11:49+00:00",
+      "fetch_status": "SUCCESS",
+      "error": null,
+      "skipped_invalid_records": 0
+    },
+    "119598": {
+      "last_fetch_timestamp": "2026-12-18T17:11:50+00:00",
+      "last_attempt_timestamp": "2026-12-18T17:11:50+00:00",
+      "fetch_status": "SUCCESS",
+      "error": null,
+      "skipped_invalid_records": 0
+    },
+    "120586": {
+      "last_fetch_timestamp": "2026-12-18T17:11:51+00:00",
+      "last_attempt_timestamp": "2026-12-18T17:11:51+00:00",
+      "fetch_status": "SUCCESS",
+      "error": null,
+      "skipped_invalid_records": 0
+    },
+    "118632": {
+      "last_fetch_timestamp": "2026-12-18T17:11:51+00:00",
+      "last_attempt_timestamp": "2026-12-18T17:11:51+00:00",
+      "fetch_status": "SUCCESS",
+      "error": null,
+      "skipped_invalid_records": 0
+    },
+    "120465": {
+      "last_fetch_timestamp": "2026-12-18T17:11:52+00:00",
+      "last_attempt_timestamp": "2026-12-18T17:11:52+00:00",
+      "fetch_status": "SUCCESS",
+      "error": null,
+      "skipped_invalid_records": 1
+    },
+    "120152": {
+      "last_fetch_timestamp": "2026-12-18T17:11:52+00:00",
+      "last_attempt_timestamp": "2026-12-18T17:11:52+00:00",
+      "fetch_status": "SUCCESS",
+      "error": null,
+      "skipped_invalid_records": 0
+    }
+  },
+  "last_batch_fetch_timestamp": "2026-12-18T17:11:49+00:00"
+}

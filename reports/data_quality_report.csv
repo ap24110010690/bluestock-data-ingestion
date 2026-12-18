@@ -1,0 +1,12 @@
+check_id,check_name,count,detail,sample_codes,status
+total_unique_fund_master_schemes,Total Unique Scheme Codes in Fund Master,40,Detected column 'amfi_code' in 1788499983024-b042c300-01_fund_master.csv.,,INFO
+total_unique_nav_history_schemes,Total Unique Scheme Codes in NAV History,40,Detected column 'amfi_code' in 1788499983331-4389156d-02_nav_history.csv.,,INFO
+matched_scheme_codes,Valid Matched Scheme Codes (Master & NAV History),40,Scheme codes present in both 01_fund_master.csv and 02_nav_history.csv.,,PASS
+missing_from_nav_history,Fund Master Schemes Missing from NAV History,0,All fund master scheme codes have NAV history coverage.,,PASS
+extra_in_nav_history,Extra Scheme Codes in NAV History Not in Fund Master,0,No orphan scheme codes found in NAV history.,,PASS
+duplicate_fund_master_schemes,Duplicate Scheme Codes in Fund Master,0,All scheme codes in fund master are unique.,,PASS
+missing_scheme_codes,Missing / Null Scheme Codes,0,"Fund Master missing: 0, NAV History missing: 0.",,PASS
+missing_nav_values,Missing NAV Values,0,Checked column 'nav' in 1788499983331-4389156d-02_nav_history.csv.,,PASS
+invalid_nav_values,Invalid or Non-Numeric / Non-Positive NAV Values,0,Non-numeric or <= 0 NAV records in column 'nav'.,,PASS
+invalid_nav_dates,Invalid or Missing NAV Dates,0,Checked column 'date' in 1788499983331-4389156d-02_nav_history.csv.,,PASS
+duplicate_nav_records,Duplicate NAV Records,0,"Checked composite key (amfi_code, date).",,PASS

@@ -1,0 +1,61 @@
+======================================================================
+BLUESTOCK MF ANALYTICS - DATASET INSPECTION REPORT
+======================================================================
+Generated Timestamp (UTC): 2026-12-18T17:11:53+00:00
+Expected Datasets:         10
+Successfully Loaded:       10
+Failed Datasets:           0
+Not Loaded Datasets:       0
+Total Rows Ingested:       87533
+Total Columns Observed:    81
+======================================================================
+
+[01] 01_fund_master.csv | Status: SUCCESS | Actual File: 1788499983024-b042c300-01_fund_master.csv
+    Shape: (40, 15) | Duplicates: 0 | Total Missing: 0 | Memory: 0.0283 MB
+    Columns: amfi_code, fund_house, scheme_name, category, sub_category, plan, launch_date, benchmark, expense_ratio_pct, exit_load_pct, min_sip_amount, min_lumpsum_amount, fund_manager, risk_category, sebi_category_code
+    Missing Values per Column: {"amfi_code": 0, "fund_house": 0, "scheme_name": 0, "category": 0, "sub_category": 0, "plan": 0, "launch_date": 0, "benchmark": 0, "expense_ratio_pct": 0, "exit_load_pct": 0, "min_sip_amount": 0, "min_lumpsum_amount": 0, "fund_manager": 0, "risk_category": 0, "sebi_category_code": 0}
+
+[02] 02_nav_history.csv | Status: SUCCESS | Actual File: 1788499983331-4389156d-02_nav_history.csv
+    Shape: (46000, 3) | Duplicates: 0 | Total Missing: 0 | Memory: 3.6412 MB
+    Columns: amfi_code, date, nav
+    Missing Values per Column: {"amfi_code": 0, "date": 0, "nav": 0}
+
+[03] 03_aum_by_fund_house.csv | Status: SUCCESS | Actual File: 1788499984134-b0cbf625-03_aum_by_fund_house.csv
+    Shape: (90, 5) | Duplicates: 0 | Total Missing: 0 | Memory: 0.0142 MB
+    Columns: date, fund_house, aum_lakh_crore, aum_crore, num_schemes
+    Missing Values per Column: {"date": 0, "fund_house": 0, "aum_lakh_crore": 0, "aum_crore": 0, "num_schemes": 0}
+
+[04] 04_monthly_sip_inflows.csv | Status: SUCCESS | Actual File: 1788499984405-d702a6c6-04_monthly_sip_inflows.csv
+    Shape: (48, 6) | Duplicates: 0 | Total Missing: 12 | Memory: 0.0048 MB
+    Columns: month, sip_inflow_crore, active_sip_accounts_crore, new_sip_accounts_lakh, sip_aum_lakh_crore, yoy_growth_pct
+    Missing Values per Column: {"month": 0, "sip_inflow_crore": 0, "active_sip_accounts_crore": 0, "new_sip_accounts_lakh": 0, "sip_aum_lakh_crore": 0, "yoy_growth_pct": 12}
+
+[05] 05_category_inflows.csv | Status: SUCCESS | Actual File: 1788499984721-4b860901-05_category_inflows.csv
+    Shape: (144, 3) | Duplicates: 0 | Total Missing: 0 | Memory: 0.0191 MB
+    Columns: month, category, net_inflow_crore
+    Missing Values per Column: {"month": 0, "category": 0, "net_inflow_crore": 0}
+
+[06] 06_industry_folio_count.csv | Status: SUCCESS | Actual File: 1788499985036-da4a0c4a-06_industry_folio_count.csv
+    Shape: (21, 6) | Duplicates: 0 | Total Missing: 0 | Memory: 0.0022 MB
+    Columns: month, total_folios_crore, equity_folios_crore, debt_folios_crore, hybrid_folios_crore, others_folios_crore
+    Missing Values per Column: {"month": 0, "total_folios_crore": 0, "equity_folios_crore": 0, "debt_folios_crore": 0, "hybrid_folios_crore": 0, "others_folios_crore": 0}
+
+[07] 07_scheme_performance.csv | Status: SUCCESS | Actual File: 1788499985420-bb134abf-07_scheme_performance.csv
+    Shape: (40, 19) | Duplicates: 0 | Total Missing: 0 | Memory: 0.0183 MB
+    Columns: amfi_code, scheme_name, fund_house, category, plan, return_1yr_pct, return_3yr_pct, return_5yr_pct, benchmark_3yr_pct, alpha, beta, sharpe_ratio, sortino_ratio, std_dev_ann_pct, max_drawdown_pct, aum_crore, expense_ratio_pct, morningstar_rating, risk_grade
+    Missing Values per Column: {"amfi_code": 0, "scheme_name": 0, "fund_house": 0, "category": 0, "plan": 0, "return_1yr_pct": 0, "return_3yr_pct": 0, "return_5yr_pct": 0, "benchmark_3yr_pct": 0, "alpha": 0, "beta": 0, "sharpe_ratio": 0, "sortino_ratio": 0, "std_dev_ann_pct": 0, "max_drawdown_pct": 0, "aum_crore": 0, "expense_ratio_pct": 0, "morningstar_rating": 0, "risk_grade": 0}
+
+[08] 08_investor_transactions.csv | Status: SUCCESS | Actual File: 1788499980509-304c1255-08_investor_transactions.csv
+    Shape: (32778, 13) | Duplicates: 0 | Total Missing: 0 | Memory: 20.6887 MB
+    Columns: investor_id, transaction_date, amfi_code, transaction_type, amount_inr, state, city, city_tier, age_group, gender, annual_income_lakh, payment_mode, kyc_status
+    Missing Values per Column: {"investor_id": 0, "transaction_date": 0, "amfi_code": 0, "transaction_type": 0, "amount_inr": 0, "state": 0, "city": 0, "city_tier": 0, "age_group": 0, "gender": 0, "annual_income_lakh": 0, "payment_mode": 0, "kyc_status": 0}
+
+[09] 09_portfolio_holdings.csv | Status: SUCCESS | Actual File: 1788499982117-e3d6ab98-09_portfolio_holdings.csv
+    Shape: (322, 8) | Duplicates: 0 | Total Missing: 0 | Memory: 0.0929 MB
+    Columns: amfi_code, stock_symbol, stock_name, sector, weight_pct, market_value_cr, current_price_inr, portfolio_date
+    Missing Values per Column: {"amfi_code": 0, "stock_symbol": 0, "stock_name": 0, "sector": 0, "weight_pct": 0, "market_value_cr": 0, "current_price_inr": 0, "portfolio_date": 0}
+
+[10] 10_benchmark_indices.csv | Status: SUCCESS | Actual File: 1788499982615-f9647ab2-10_benchmark_indices.csv
+    Shape: (8050, 3) | Duplicates: 0 | Total Missing: 0 | Memory: 1.0946 MB
+    Columns: date, index_name, close_value
+    Missing Values per Column: {"date": 0, "index_name": 0, "close_value": 0}

@@ -1,0 +1,33 @@
+======================================================================
+BLUESTOCK MF ANALYTICS - AMFI SCHEME CODE & DATA QUALITY SUMMARY
+======================================================================
+Validation Timestamp (UTC): 2026-12-18T17:04:59+00:00
+Overall Validation Status:  PASS
+Fund Master Source File:    1788499983024-b042c300-01_fund_master.csv
+NAV History Source File:    1788499983331-4389156d-02_nav_history.csv
+
+Detected Schema Columns:
+  - Fund Master Scheme Code Col: amfi_code
+  - NAV History Scheme Code Col: amfi_code
+  - NAV Value Column:            nav
+  - NAV Date Column:             date
+
+Summary Metrics:
+  - Total Records Checked:              46040
+  - Unique Scheme Codes (Fund Master):  40
+  - Unique Scheme Codes (NAV History):  40
+  - Matched Valid Scheme Codes:         40
+  - Missing from NAV History:           0
+  - Extra in NAV History:               0
+  - Duplicate Master Scheme Codes:      0
+  - Missing / Null Scheme Codes:        0
+  - Missing NAV Values:                 0
+  - Invalid / Non-Numeric NAV Values:   0
+  - Invalid / Missing NAV Dates:        0
+  - Duplicate NAV Records:              0
+
+Note on Coverage Gaps:
+  Scheme codes present in 01_fund_master.csv without rows in 02_nav_history.csv
+  are flagged as missing NAV history coverage and are not automatically marked
+  invalid AMFI scheme codes without explicit reason.
+======================================================================

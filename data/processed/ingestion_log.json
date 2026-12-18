@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": "2026-12-18T17:04:20+00:00",
+    "dataset_key": "01_fund_master",
+    "canonical_filename": "01_fund_master.csv",
+    "actual_filename": "1788499983024-b042c300-01_fund_master.csv",
+    "status": "SUCCESS",
+    "rows": 40,
+    "columns": 15,
+    "message": "Ingested 40 rows x 15 cols from 1788499983024-b042c300-01_fund_master.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:04:20+00:00",
+    "dataset_key": "02_nav_history",
+    "canonical_filename": "02_nav_history.csv",
+    "actual_filename": "1788499983331-4389156d-02_nav_history.csv",
+    "status": "SUCCESS",
+    "rows": 46000,
+    "columns": 3,
+    "message": "Ingested 46000 rows x 3 cols from 1788499983331-4389156d-02_nav_history.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:04:20+00:00",
+    "dataset_key": "03_aum_by_fund_house",
+    "canonical_filename": "03_aum_by_fund_house.csv",
+    "actual_filename": "1788499984134-b0cbf625-03_aum_by_fund_house.csv",
+    "status": "SUCCESS",
+    "rows": 90,
+    "columns": 5,
+    "message": "Ingested 90 rows x 5 cols from 1788499984134-b0cbf625-03_aum_by_fund_house.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:04:20+00:00",
+    "dataset_key": "04_monthly_sip_inflows",
+    "canonical_filename": "04_monthly_sip_inflows.csv",
+    "actual_filename": "1788499984405-d702a6c6-04_monthly_sip_inflows.csv",
+    "status": "SUCCESS",
+    "rows": 48,
+    "columns": 6,
+    "message": "Ingested 48 rows x 6 cols from 1788499984405-d702a6c6-04_monthly_sip_inflows.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:04:20+00:00",
+    "dataset_key": "05_category_inflows",
+    "canonical_filename": "05_category_inflows.csv",
+    "actual_filename": "1788499984721-4b860901-05_category_inflows.csv",
+    "status": "SUCCESS",
+    "rows": 144,
+    "columns": 3,
+    "message": "Ingested 144 rows x 3 cols from 1788499984721-4b860901-05_category_inflows.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:04:20+00:00",
+    "dataset_key": "06_industry_folio_count",
+    "canonical_filename": "06_industry_folio_count.csv",
+    "actual_filename": "1788499985036-da4a0c4a-06_industry_folio_count.csv",
+    "status": "SUCCESS",
+    "rows": 21,
+    "columns": 6,
+    "message": "Ingested 21 rows x 6 cols from 1788499985036-da4a0c4a-06_industry_folio_count.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:04:20+00:00",
+    "dataset_key": "07_scheme_performance",
+    "canonical_filename": "07_scheme_performance.csv",
+    "actual_filename": "1788499985420-bb134abf-07_scheme_performance.csv",
+    "status": "SUCCESS",
+    "rows": 40,
+    "columns": 19,
+    "message": "Ingested 40 rows x 19 cols from 1788499985420-bb134abf-07_scheme_performance.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:04:20+00:00",
+    "dataset_key": "08_investor_transactions",
+    "canonical_filename": "08_investor_transactions.csv",
+    "actual_filename": "1788499980509-304c1255-08_investor_transactions.csv",
+    "status": "SUCCESS",
+    "rows": 32778,
+    "columns": 13,
+    "message": "Ingested 32778 rows x 13 cols from 1788499980509-304c1255-08_investor_transactions.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:04:20+00:00",
+    "dataset_key": "09_portfolio_holdings",
+    "canonical_filename": "09_portfolio_holdings.csv",
+    "actual_filename": "1788499982117-e3d6ab98-09_portfolio_holdings.csv",
+    "status": "SUCCESS",
+    "rows": 322,
+    "columns": 8,
+    "message": "Ingested 322 rows x 8 cols from 1788499982117-e3d6ab98-09_portfolio_holdings.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:04:20+00:00",
+    "dataset_key": "10_benchmark_indices",
+    "canonical_filename": "10_benchmark_indices.csv",
+    "actual_filename": "1788499982615-f9647ab2-10_benchmark_indices.csv",
+    "status": "SUCCESS",
+    "rows": 8050,
+    "columns": 3,
+    "message": "Ingested 8050 rows x 3 cols from 1788499982615-f9647ab2-10_benchmark_indices.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:00:08+00:00",
+    "dataset_key": "01_fund_master",
+    "canonical_filename": "01_fund_master.csv",
+    "actual_filename": "1788499983024-b042c300-01_fund_master.csv",
+    "status": "SUCCESS",
+    "rows": 40,
+    "columns": 15,
+    "message": "Ingested 40 rows x 15 cols from 1788499983024-b042c300-01_fund_master.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:00:08+00:00",
+    "dataset_key": "02_nav_history",
+    "canonical_filename": "02_nav_history.csv",
+    "actual_filename": "1788499983331-4389156d-02_nav_history.csv",
+    "status": "SUCCESS",
+    "rows": 46000,
+    "columns": 3,
+    "message": "Ingested 46000 rows x 3 cols from 1788499983331-4389156d-02_nav_history.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:00:08+00:00",
+    "dataset_key": "03_aum_by_fund_house",
+    "canonical_filename": "03_aum_by_fund_house.csv",
+    "actual_filename": "1788499984134-b0cbf625-03_aum_by_fund_house.csv",
+    "status": "SUCCESS",
+    "rows": 90,
+    "columns": 5,
+    "message": "Ingested 90 rows x 5 cols from 1788499984134-b0cbf625-03_aum_by_fund_house.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:00:08+00:00",
+    "dataset_key": "04_monthly_sip_inflows",
+    "canonical_filename": "04_monthly_sip_inflows.csv",
+    "actual_filename": "1788499984405-d702a6c6-04_monthly_sip_inflows.csv",
+    "status": "SUCCESS",
+    "rows": 48,
+    "columns": 6,
+    "message": "Ingested 48 rows x 6 cols from 1788499984405-d702a6c6-04_monthly_sip_inflows.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:00:08+00:00",
+    "dataset_key": "05_category_inflows",
+    "canonical_filename": "05_category_inflows.csv",
+    "actual_filename": "1788499984721-4b860901-05_category_inflows.csv",
+    "status": "SUCCESS",
+    "rows": 144,
+    "columns": 3,
+    "message": "Ingested 144 rows x 3 cols from 1788499984721-4b860901-05_category_inflows.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:00:08+00:00",
+    "dataset_key": "06_industry_folio_count",
+    "canonical_filename": "06_industry_folio_count.csv",
+    "actual_filename": "1788499985036-da4a0c4a-06_industry_folio_count.csv",
+    "status": "SUCCESS",
+    "rows": 21,
+    "columns": 6,
+    "message": "Ingested 21 rows x 6 cols from 1788499985036-da4a0c4a-06_industry_folio_count.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:00:08+00:00",
+    "dataset_key": "07_scheme_performance",
+    "canonical_filename": "07_scheme_performance.csv",
+    "actual_filename": "1788499985420-bb134abf-07_scheme_performance.csv",
+    "status": "SUCCESS",
+    "rows": 40,
+    "columns": 19,
+    "message": "Ingested 40 rows x 19 cols from 1788499985420-bb134abf-07_scheme_performance.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:00:08+00:00",
+    "dataset_key": "08_investor_transactions",
+    "canonical_filename": "08_investor_transactions.csv",
+    "actual_filename": "1788499980509-304c1255-08_investor_transactions.csv",
+    "status": "SUCCESS",
+    "rows": 32778,
+    "columns": 13,
+    "message": "Ingested 32778 rows x 13 cols from 1788499980509-304c1255-08_investor_transactions.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:00:08+00:00",
+    "dataset_key": "09_portfolio_holdings",
+    "canonical_filename": "09_portfolio_holdings.csv",
+    "actual_filename": "1788499982117-e3d6ab98-09_portfolio_holdings.csv",
+    "status": "SUCCESS",
+    "rows": 322,
+    "columns": 8,
+    "message": "Ingested 322 rows x 8 cols from 1788499982117-e3d6ab98-09_portfolio_holdings.csv"
+  },
+  {
+    "timestamp": "2026-12-18T17:00:08+00:00",
+    "dataset_key": "10_benchmark_indices",
+    "canonical_filename": "10_benchmark_indices.csv",
+    "actual_filename": "1788499982615-f9647ab2-10_benchmark_indices.csv",
+    "status": "SUCCESS",
+    "rows": 8050,
+    "columns": 3,
+    "message": "Ingested 8050 rows x 3 cols from 1788499982615-f9647ab2-10_benchmark_indices.csv"
+  },
+  {
+    "timestamp": "2026-12-18T06:24:49+00:00",
+    "dataset_key": "01_fund_master",
+    "canonical_filename": "01_fund_master.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '01_fund_master.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:49+00:00",
+    "dataset_key": "02_nav_history",
+    "canonical_filename": "02_nav_history.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '02_nav_history.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:49+00:00",
+    "dataset_key": "03_aum_by_fund_house",
+    "canonical_filename": "03_aum_by_fund_house.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '03_aum_by_fund_house.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:49+00:00",
+    "dataset_key": "04_monthly_sip_inflows",
+    "canonical_filename": "04_monthly_sip_inflows.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '04_monthly_sip_inflows.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:49+00:00",
+    "dataset_key": "05_category_inflows",
+    "canonical_filename": "05_category_inflows.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '05_category_inflows.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:49+00:00",
+    "dataset_key": "06_industry_folio_count",
+    "canonical_filename": "06_industry_folio_count.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '06_industry_folio_count.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:49+00:00",
+    "dataset_key": "07_scheme_performance",
+    "canonical_filename": "07_scheme_performance.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '07_scheme_performance.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:49+00:00",
+    "dataset_key": "08_investor_transactions",
+    "canonical_filename": "08_investor_transactions.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '08_investor_transactions.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:49+00:00",
+    "dataset_key": "09_portfolio_holdings",
+    "canonical_filename": "09_portfolio_holdings.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '09_portfolio_holdings.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:49+00:00",
+    "dataset_key": "10_benchmark_indices",
+    "canonical_filename": "10_benchmark_indices.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '10_benchmark_indices.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:32+00:00",
+    "dataset_key": "01_fund_master",
+    "canonical_filename": "01_fund_master.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '01_fund_master.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:32+00:00",
+    "dataset_key": "02_nav_history",
+    "canonical_filename": "02_nav_history.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '02_nav_history.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:32+00:00",
+    "dataset_key": "03_aum_by_fund_house",
+    "canonical_filename": "03_aum_by_fund_house.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '03_aum_by_fund_house.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:32+00:00",
+    "dataset_key": "04_monthly_sip_inflows",
+    "canonical_filename": "04_monthly_sip_inflows.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '04_monthly_sip_inflows.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:32+00:00",
+    "dataset_key": "05_category_inflows",
+    "canonical_filename": "05_category_inflows.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '05_category_inflows.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:32+00:00",
+    "dataset_key": "06_industry_folio_count",
+    "canonical_filename": "06_industry_folio_count.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '06_industry_folio_count.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:32+00:00",
+    "dataset_key": "07_scheme_performance",
+    "canonical_filename": "07_scheme_performance.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '07_scheme_performance.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:32+00:00",
+    "dataset_key": "08_investor_transactions",
+    "canonical_filename": "08_investor_transactions.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '08_investor_transactions.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:32+00:00",
+    "dataset_key": "09_portfolio_holdings",
+    "canonical_filename": "09_portfolio_holdings.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '09_portfolio_holdings.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:32+00:00",
+    "dataset_key": "10_benchmark_indices",
+    "canonical_filename": "10_benchmark_indices.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '10_benchmark_indices.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:07+00:00",
+    "dataset_key": "01_fund_master",
+    "canonical_filename": "01_fund_master.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '01_fund_master.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:07+00:00",
+    "dataset_key": "02_nav_history",
+    "canonical_filename": "02_nav_history.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '02_nav_history.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:07+00:00",
+    "dataset_key": "03_aum_by_fund_house",
+    "canonical_filename": "03_aum_by_fund_house.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '03_aum_by_fund_house.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:07+00:00",
+    "dataset_key": "04_monthly_sip_inflows",
+    "canonical_filename": "04_monthly_sip_inflows.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '04_monthly_sip_inflows.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:07+00:00",
+    "dataset_key": "05_category_inflows",
+    "canonical_filename": "05_category_inflows.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '05_category_inflows.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:07+00:00",
+    "dataset_key": "06_industry_folio_count",
+    "canonical_filename": "06_industry_folio_count.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '06_industry_folio_count.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:07+00:00",
+    "dataset_key": "07_scheme_performance",
+    "canonical_filename": "07_scheme_performance.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '07_scheme_performance.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:07+00:00",
+    "dataset_key": "08_investor_transactions",
+    "canonical_filename": "08_investor_transactions.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '08_investor_transactions.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:07+00:00",
+    "dataset_key": "09_portfolio_holdings",
+    "canonical_filename": "09_portfolio_holdings.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '09_portfolio_holdings.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:24:07+00:00",
+    "dataset_key": "10_benchmark_indices",
+    "canonical_filename": "10_benchmark_indices.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '10_benchmark_indices.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:23:49+00:00",
+    "dataset_key": "01_fund_master",
+    "canonical_filename": "01_fund_master.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '01_fund_master.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:23:49+00:00",
+    "dataset_key": "02_nav_history",
+    "canonical_filename": "02_nav_history.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '02_nav_history.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:23:49+00:00",
+    "dataset_key": "03_aum_by_fund_house",
+    "canonical_filename": "03_aum_by_fund_house.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '03_aum_by_fund_house.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:23:49+00:00",
+    "dataset_key": "04_monthly_sip_inflows",
+    "canonical_filename": "04_monthly_sip_inflows.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '04_monthly_sip_inflows.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:23:49+00:00",
+    "dataset_key": "05_category_inflows",
+    "canonical_filename": "05_category_inflows.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '05_category_inflows.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:23:49+00:00",
+    "dataset_key": "06_industry_folio_count",
+    "canonical_filename": "06_industry_folio_count.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '06_industry_folio_count.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:23:49+00:00",
+    "dataset_key": "07_scheme_performance",
+    "canonical_filename": "07_scheme_performance.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '07_scheme_performance.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:23:49+00:00",
+    "dataset_key": "08_investor_transactions",
+    "canonical_filename": "08_investor_transactions.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '08_investor_transactions.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:23:49+00:00",
+    "dataset_key": "09_portfolio_holdings",
+    "canonical_filename": "09_portfolio_holdings.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '09_portfolio_holdings.csv' not found in data/raw/datasets/."
+  },
+  {
+    "timestamp": "2026-12-18T06:23:49+00:00",
+    "dataset_key": "10_benchmark_indices",
+    "canonical_filename": "10_benchmark_indices.csv",
+    "actual_filename": null,
+    "status": "NOT LOADED",
+    "rows": 0,
+    "columns": 0,
+    "message": "Expected CSV file '10_benchmark_indices.csv' not found in data/raw/datasets/."
+  }
+]
